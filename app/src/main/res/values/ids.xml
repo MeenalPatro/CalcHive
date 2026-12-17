@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kept as resource IDs for optional legacy header decorations used by MainActivity. -->
+    <item name="header_back" type="id" />
+    <item name="history_sticker" type="id" />
+    <item name="favourites_sticker" type="id" />
+    <item name="left_aligned_input" type="id" />
+</resources>

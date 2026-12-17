@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/header_theme_pill"
+    android:layout_width="56dp"
+    android:layout_height="32dp"
+    android:background="@drawable/bg_toggle_track"
+    android:clickable="true"
+    android:contentDescription="Change theme"
+    android:focusable="true"
+    android:padding="3dp">
+
+    <ImageView
+        android:id="@+id/header_theme"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_gravity="start|center_vertical"
+        android:background="@drawable/bg_toggle_thumb"
+        android:contentDescription="Change theme"
+        android:padding="5dp"
+        android:src="@drawable/ic_moon"
+        android:tint="@color/primary_button_text" />
+</FrameLayout>

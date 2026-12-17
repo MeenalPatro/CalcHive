@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_navigation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_bottom_nav"
+    android:elevation="6dp"
+    android:gravity="center"
+    android:minHeight="@dimen/nav_height"
+    android:orientation="horizontal"
+    android:paddingHorizontal="6dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <include layout="@layout/item_nav_home" />
+    <include layout="@layout/item_nav_tools" />
+    <include layout="@layout/item_nav_history" />
+    <include layout="@layout/item_nav_favourites" />
+    <include layout="@layout/item_nav_settings" />
+</LinearLayout>

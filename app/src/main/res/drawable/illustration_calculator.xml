@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- Subtle soft halo behind calculator -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:fillAlpha="0.35"
+        android:pathData="M78,18a52,52 0,1 0,0 104a52,52 0,1 0,0 -104" />
+    <!-- 3 golden yellow spark rays on top-left -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,25L14,19M20,35L9,35M25,44L17,50"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <!-- Tilted 3D dark navy calculator body -->
+    <group
+        android:pivotX="75"
+        android:pivotY="72"
+        android:rotation="11">
+        <!-- Subtle side/bottom depth shadow -->
+        <path
+            android:fillColor="#09152B"
+            android:pathData="M43,23h64a12,12 0,0 1,12 12v74a12,12 0,0 1,-12 12h-64a12,12 0,0 1,-12 -12v-74a12,12 0,0 1,12 -12z" />
+        <!-- Main calculator face -->
+        <path
+            android:fillColor="#16294D"
+            android:pathData="M40,19h64a12,12 0,0 1,12 12v74a12,12 0,0 1,-12 12h-64a12,12 0,0 1,-12 -12v-74a12,12 0,0 1,12 -12z" />
+        <!-- Display screen -->
+        <path
+            android:fillColor="#F1F5F9"
+            android:pathData="M42,27h60a5,5 0,0 1,5 5v17a5,5 0,0 1,-5 5h-60a5,5 0,0 1,-5 -5v-17a5,5 0,0 1,5 -5z" />
+        <!-- Display bars representing 123456 -->
+        <path
+            android:fillColor="#0F2143"
+            android:pathData="M56,36h3.5v10h-3.5zM62,36h8v2.4h-5.4v1.6h4.6v2.2h-4.6v1.6h5.6v2.2h-8.2zM73,36h8v2.4h-5.4v1.4h4.2v2.2h-4.2v1.6h5.4v2.4h-8zM84,36h3v5h3.2v-5h2.8v10h-2.8v-2.6h-6.2zM95,36h7v2.4h-4.4v1.5h4.4v6.1h-7v-2.4h4.4v-1.5h-4.4z" />
+        <!-- Row 1 white keys: + - ÷ -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M41,62h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4zM64,62h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4zM87,62h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4z" />
+        <!-- Row 2 white keys: × ÷ and golden = -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M41,86h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4zM64,86h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4z" />
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M87,86h16a4,4 0,0 1,4 4v11a4,4 0,0 1,-4 4h-16a4,4 0,0 1,-4 -4v-11a4,4 0,0 1,4 -4z" />
+        <!-- Key symbols (+, -, ÷, ×, ÷, =) -->
+        <path
+            android:fillColor="#0F2143"
+            android:pathData="M47.8,67h2.4v9h-2.4zM44.5,70.3h9v2.4h-9zM67.5,70.3h9v2.4h-9zM90.5,70.4h9v2.2h-9zM93.8,66.8h2.4v2.4h-2.4zM93.8,73.8h2.4v2.4h-2.4zM45.5,91.5l1.7,-1.7l6.6,6.6l-1.7,1.7zM52.1,89.8l1.7,1.7l-6.6,6.6l-1.7,-1.7zM67.5,94.4h9v2.2h-9zM70.8,90.8h2.4v2.4h-2.4zM70.8,97.8h2.4v2.4h-2.4z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M90.5,92.5h9v2.2h-9zM90.5,96.5h9v2.2h-9z" />
+    </group>
+</vector>

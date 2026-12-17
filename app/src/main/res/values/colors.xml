@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0F2143</color>
+    <color name="colorPrimaryDark">#09162E</color>
+    <color name="colorAccent">#2563EB</color>
+
+    <color name="textDark">#0F1F3D</color>
+    <color name="textLight">#64748B</color>
+
+    <color name="bgMain">#F5F7FB</color>
+    <color name="cardSurface">#FFFFFF</color>
+    <color name="searchSurface">#FFFFFF</color>
+    <color name="inputSurface">#F6F8FC</color>
+    <color name="inputHint">#57677D</color>
+    <color name="bgPurpleLight">#F3E8FF</color>
+    <color name="bgBlueLight">#EFF6FF</color>
+    <color name="bgPinkLight">#FEE2E2</color>
+    <color name="bgYellowLight">#FEF3C7</color>
+    <color name="bgMintLight">#ECFDF5</color>
+    <color name="bgPeachLight">#FFF7ED</color>
+
+    <!-- Tool category palette: 8 distinct pastel-tinted surfaces, icon tiles, and high-contrast accents. -->
+    <color name="tool_basic_surface">#F4F8FF</color>
+    <color name="tool_basic_icon_surface">#E6F0FF</color>
+    <color name="tool_basic_accent">#1D4ED8</color>
+    <color name="tool_education_surface">#F7F4FF</color>
+    <color name="tool_education_icon_surface">#EDE9FE</color>
+    <color name="tool_education_accent">#6D28D9</color>
+    <color name="tool_health_surface">#FFF4F6</color>
+    <color name="tool_health_icon_surface">#FFE4EA</color>
+    <color name="tool_health_accent">#BE123C</color>
+    <color name="tool_finance_surface">#FFF9EC</color>
+    <color name="tool_finance_icon_surface">#FEF3C7</color>
+    <color name="tool_finance_accent">#A14A08</color>
+    <color name="tool_units_surface">#F1F9FF</color>
+    <color name="tool_units_icon_surface">#E0F2FE</color>
+    <color name="tool_units_accent">#0369A1</color>
+    <color name="tool_date_surface">#F1FBF6</color>
+    <color name="tool_date_icon_surface">#DCFCE7</color>
+    <color name="tool_date_accent">#047857</color>
+    <color name="tool_utilities_surface">#F3F4F6</color>
+    <color name="tool_utilities_icon_surface">#E5E7EB</color>
+    <color name="tool_utilities_accent">#4B5563</color>
+    <color name="tool_shared_surface">#FFF6EE</color>
+    <color name="tool_shared_icon_surface">#FFEDD5</color>
+    <color name="tool_shared_accent">#B83B0B</color>
+
+    <!-- Calendar indicators retain strong text contrast on their highlighted dates. -->
+    <color name="calendarAccentText">#FFFFFF</color>
+    <color name="calendarWeekendText">#B42318</color>
+    <color name="calendarTodayOutline">#0F2143</color>
+    <color name="calendarPeriod">#7F1D1D</color>
+    <color name="calendarPredictedPeriod">#DC2626</color>
+    <color name="calendarFertile">#FBCFE8</color>
+    <color name="calendarOvulation">#7C3AED</color>
+    <color name="calendarEventText">#FFFFFF</color>
+    <color name="calendarFertileText">#0F1F3D</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="textMuted">#64748B</color>
+    <color name="chipStroke">#E2E8F0</color>
+    <color name="brandSurface">#EFF4FA</color>
+    <color name="headingNavy">#0F2143</color>
+    <color name="resultPurple">#2563EB</color>
+    <color name="primaryText">#0F1F3D</color>
+    <color name="secondaryText">#64748B</color>
+    <color name="outlineSoft">#E6ECF4</color>
+    <color name="iconSurface">#F1F5F9</color>
+    <color name="toggleTrack">#E8EEF5</color>
+    <color name="filterSurface">#FFFFFF</color>
+    <color name="heroStart">#FFFFFF</color>
+    <color name="heroEnd">#F9FBFF</color>
+    <color name="quoteStart">#FFF8EB</color>
+    <color name="quoteEnd">#FFFBF2</color>
+    <color name="welcomeStart">#F5F7FB</color>
+    <color name="welcomeCenter">#FFFFFF</color>
+    <color name="welcomeEnd">#EFF6FF</color>
+    <color name="quoteText">#334155</color>
+    <color name="sectionToolsHeading">#2563EB</color>
+    <color name="sectionSettingsHeading">#0F2143</color>
+    <color name="cardOutline">#E6ECF4</color>
+    <color name="accentRose">#DC2626</color>
+    <color name="accentHeart">#E11D48</color>
+    <color name="accentPurple">#7C3AED</color>
+    <color name="accentMint">#10B981</color>
+    <color name="accentPeach">#F59E0B</color>
+    <color name="accentBlue">#2563EB</color>
+
+    <!-- Interactive components & developer credit -->
+    <color name="primary_button_text">#FFFFFF</color>
+    <color name="calc_operator_bg">#0F2143</color>
+    <color name="calc_operator_fg">#FFFFFF</color>
+    <color name="calc_function_bg">#EFF6FF</color>
+    <color name="calc_function_fg">#2563EB</color>
+    <color name="calc_clear_bg">#FEE2E2</color>
+    <color name="calc_clear_fg">#DC2626</color>
+    <color name="calc_backspace_bg">#F1F5F9</color>
+    <color name="calc_backspace_fg">#0F1F3D</color>
+    <color name="calc_equals_start">#F59E0B</color>
+    <color name="calc_equals_end">#F59E0B</color>
+    <color name="calc_equals_fg">#0F1F3D</color>
+    <color name="developer_credit_bg">#FFFFFF</color>
+    <color name="developer_credit_stroke">#DCE6F2</color>
+    <color name="developer_credit_text">#0F2143</color>
+    <color name="developer_credit_star">#F59E0B</color>
+    <color name="developer_credit_heart">#2563EB</color>
+
+    <!-- Splash Screen Colors -->
+    <color name="splash_bg_start">#F5F7FB</color>
+    <color name="splash_bg_center">#FFFFFF</color>
+    <color name="splash_bg_end">#EFF5FF</color>
+    <color name="splash_text_title">#0F2143</color>
+    <color name="splash_text_subtitle">#64748B</color>
+
+    <!-- Welcome / Onboarding Screen Colors -->
+    <color name="welcome_bg">#F5F7FB</color>
+    <color name="welcome_corner_pink">#FEF3C7</color>
+    <color name="welcome_corner_lavender">#EFF6FF</color>
+    <color name="welcome_corner_lavender_bottom">#EFF6FF</color>
+    <color name="welcome_corner_blue">#E0F2FE</color>
+
+    <color name="onboard_title">#0F2143</color>
+    <color name="onboard_body">#64748B</color>
+    <color name="onboard_sparkle">#F59E0B</color>
+
+    <color name="onboarding_skip_bg">#FFFFFF</color>
+    <color name="onboarding_skip_text">#0F2143</color>
+    <color name="dot_inactive">#CBD5E1</color>
+
+    <color name="onboarding_quote_bg">#FFFFFF</color>
+    <color name="onboarding_quote_stroke">#E6ECF4</color>
+    <color name="onboarding_quote_text">#334155</color>
+
+    <color name="onboard_card_pink_bg">#FFF1F2</color>
+    <color name="onboard_card_pink_stroke">#FECDD3</color>
+    <color name="onboard_card_pink_text">#BE123C</color>
+
+    <color name="onboard_card_mint_bg">#ECFDF5</color>
+    <color name="onboard_card_mint_stroke">#A7F3D0</color>
+    <color name="onboard_card_mint_text">#047857</color>
+
+    <color name="onboard_card_lavender_bg">#F3E8FF</color>
+    <color name="onboard_card_lavender_stroke">#DDD6FE</color>
+    <color name="onboard_card_lavender_text">#6D28D9</color>
+
+    <color name="onboard_card_peach_bg">#FEF3C7</color>
+    <color name="onboard_card_peach_stroke">#FDE68A</color>
+    <color name="onboard_card_peach_text">#A14A08</color>
+
+    <color name="onboard_card_blue_bg">#EFF6FF</color>
+    <color name="onboard_card_blue_stroke">#BFDBFE</color>
+    <color name="onboard_card_blue_text">#1D4ED8</color>
+
+    <color name="onboard_card_advanced_text">#5B21B6</color>
+
+    <color name="onboard_phone_screen_bg">#FFFFFF</color>
+    <color name="onboard_phone_screen_stroke">#E2E8F0</color>
+    <color name="onboard_phone_screen_text">#0F2143</color>
+    <color name="onboard_phone_item_text">#1E293B</color>
+
+    <color name="onboard_scene_backdrop_1">#EFF6FF</color>
+    <color name="onboard_scene_backdrop_2">#FEF3C7</color>
+    <color name="onboard_scene_backdrop_3">#EFF6FF</color>
+    <color name="onboard_scene_backdrop_4">#DBEAFE</color>
+</resources>
